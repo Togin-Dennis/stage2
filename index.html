@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nexus Tech Society - A premier community for technologists, developers, and creators empowering the next generation through open innovation, hackathons, and mentorship.">
+  <title>Nexus Tech Society | Empowering Tech Innovators & Creators</title>
+  
+  <!-- Common External Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Favicon / Logo -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+</head>
+<body>
+  <!-- Accessible Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ========================================================================
+       COMMON NAVIGATION HEADER
+       ======================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-container">
+      <!-- Brand Logo & Name -->
+      <a href="index.html" class="site-brand" aria-label="Nexus Tech Society Home">
+        <img src="assets/images/logo.svg" alt="Nexus Tech Society Logo" class="brand-logo-img" width="38" height="38">
+        <div class="brand-text-wrapper">
+          <span class="brand-title"><span class="brand-gradient">NEXUS</span> TECH</span>
+          <span class="brand-subtitle">Society &bull; Est. 2020</span>
+        </div>
+      </a>
+
+      <!-- Navigation Menu & Mobile Drawer -->
+      <nav class="nav-menu-wrapper" id="primaryNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="events.html" class="nav-link">Events</a>
+          </li>
+          <li class="nav-item">
+            <a href="gallery.html" class="nav-link">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link">Contact / Join</a>
+          </li>
+        </ul>
+
+        <!-- Mobile Drawer CTA (visible only inside mobile drawer) -->
+        <div class="header-mobile-cta" style="display: none;">
+          <a href="contact.html" class="btn btn-primary" style="width: 100%;">Join Society</a>
+        </div>
+      </nav>
+
+      <!-- Desktop Header Actions -->
+      <div class="header-actions">
+        <!-- Dark / Light Mode Toggle -->
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle Dark/Light Theme">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+        <a href="contact.html" class="btn btn-primary btn-sm">Join Us</a>
+        <!-- Hamburger Menu Button -->
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       MAIN PAGE CONTENT
+       ======================================================================== -->
+  <main id="main-content">
+    
+    <!-- ----------------------------------------------------------------------
+         A. HERO SECTION
+         ---------------------------------------------------------------------- -->
+    <section class="hero-section" aria-label="Hero Section">
+      <div class="container">
+        <div class="hero-content">
+          <!-- Status Badge -->
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            <span>Annual Tech Summit 2026 &bull; Registration Now Open</span>
+          </div>
+
+          <!-- Hero Main Title -->
+          <h1 class="hero-title">
+            Innovate. Collaborate. <br>
+            <span class="text-gradient">Transform the Future.</span>
+          </h1>
+
+          <!-- Hero Lead Description -->
+          <p class="hero-desc">
+            Nexus Tech Society connects aspiring developers, experienced engineers, and tech visionaries. 
+            Join our global community to build open-source tools, compete in hackathons, and master cutting-edge technologies.
+          </p>
+
+          <!-- Primary & Secondary CTA Buttons -->
+          <div class="hero-buttons">
+            <a href="contact.html" class="btn btn-primary btn-lg">
+              <span>Join Our Community</span>
+              <span class="btn-icon-right">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </a>
+            <a href="events.html" class="btn btn-outline-white btn-lg">
+              <span>Explore Events</span>
+            </a>
+          </div>
+
+          <!-- Quick Statistics Counter Row -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-number">5,200<span>+</span></div>
+              <div class="stat-label">Active Members</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">48<span>+</span></div>
+              <div class="stat-label">Annual Events</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">120<span>+</span></div>
+              <div class="stat-label">Tech Mentors</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">98<span>%</span></div>
+              <div class="stat-label">Satisfaction Rate</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         B. INTRODUCTION SECTION
+         ---------------------------------------------------------------------- -->
+    <section class="section" aria-label="About Nexus Introduction">
+      <div class="container">
+        <div class="intro-grid">
+          <!-- Text Content -->
+          <div class="intro-content">
+            <span class="section-eyebrow">Who We Are</span>
+            <h2 class="intro-title">Empowering Builders to Shape Tomorrow's Technology</h2>
+            <p class="intro-text">
+              Founded in 2020, Nexus Tech Society is an independent non-profit collective dedicated to fostering technical excellence, peer collaboration, and inclusive opportunities in computing and digital design.
+            </p>
+            <p class="intro-text">
+              Whether you are a college student writing your first lines of code or a seasoned software engineer architecting distributed systems, Nexus provides the mentorship, community support, and hands-on platforms needed to thrive.
+            </p>
+
+            <ul class="intro-features-list">
+              <li class="intro-feature-item">
+                <svg class="intro-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span class="intro-feature-text">100% Free and open community workshops without paywalls</span>
+              </li>
+              <li class="intro-feature-item">
+                <svg class="intro-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span class="intro-feature-text">Direct 1-on-1 mentorship with industry leads from top tech firms</span>
+              </li>
+              <li class="intro-feature-item">
+                <svg class="intro-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span class="intro-feature-text">Collaborative real-world open source projects and hackathons</span>
+              </li>
+            </ul>
+
+            <a href="about.html" class="btn btn-secondary">
+              <span>Discover Our Story</span>
+              <span class="btn-icon-right">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </a>
+          </div>
+
+          <!-- Supporting Imagery & Floating Badge -->
+          <div class="intro-image-wrapper">
+            <div class="intro-image-card">
+              <img src="assets/images/about.jpg" alt="Nexus Tech Society community members collaborating on a coding project" class="intro-image" loading="lazy">
+            </div>
+            <!-- Floating Decorative Card -->
+            <div class="intro-badge-card">
+              <div class="badge-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+              </div>
+              <div>
+                <div class="badge-text-title">6+ Years of Impact</div>
+                <div class="badge-text-desc">Ranked #1 regional developer community</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         C. HIGHLIGHTS SECTION
+         ---------------------------------------------------------------------- -->
+    <section class="section section-alt" aria-label="Key Highlights">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Our Core Pillars</span>
+          <h2 class="section-title">What Makes Nexus Different</h2>
+          <p class="section-desc">
+            We offer comprehensive pathways designed to take you from foundational understanding to industry-grade technical leadership.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Card 1 -->
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <h3 class="feature-title">Hackathons & Sprints</h3>
+            <p class="feature-desc">
+              Fast-paced, team-based hackathons where participants build functional software, test hypotheses, and pitch to industry judges.
+            </p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+            </div>
+            <h3 class="feature-title">Hands-on Workshops</h3>
+            <p class="feature-desc">
+              Bi-weekly practical masterclasses covering cloud native architecture, modern web development, artificial intelligence, and DevOps.
+            </p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3 class="feature-title">1-on-1 Mentorship</h3>
+            <p class="feature-desc">
+              Tailored guidance on software engineering careers, system design interviews, resume reviews, and portfolio architecture.
+            </p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path></svg>
+            </div>
+            <h3 class="feature-title">Open Source Labs</h3>
+            <p class="feature-desc">
+              Collaborative public repositories built by our community members, giving real contributions for your GitHub portfolio.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         D. UPCOMING EVENTS PREVIEW
+         ---------------------------------------------------------------------- -->
+    <section class="section" aria-label="Upcoming Events Preview">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Mark Your Calendar</span>
+          <h2 class="section-title">Featured Upcoming Events</h2>
+          <p class="section-desc">
+            Connect in-person or virtually at our flagship conferences, interactive code labs, and developer networking nights.
+          </p>
+        </div>
+
+        <div class="events-grid">
+          <!-- Event Preview 1 -->
+          <article class="event-card" data-category="summits">
+            <div class="event-image-box">
+              <img src="assets/images/event-1.jpg" alt="Global AI & Tech Summit 2026 Keynote Stage" class="event-image" loading="lazy">
+              <span class="event-badge-tag">Conference</span>
+            </div>
+            <div class="event-card-body">
+              <div class="event-meta">
+                <span class="meta-item meta-date">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                  Oct 15–17, 2026
+                </span>
+                <span class="meta-item meta-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  San Francisco &bull; Hybrid
+                </span>
+              </div>
+              <h3 class="event-title">Global AI &amp; Tech Summit 2026</h3>
+              <p class="event-desc">
+                Our flagship 3-day conference featuring 40+ keynotes, engineering panel discussions, and generative AI technical exhibitions.
+              </p>
+              <div class="event-card-footer">
+                <span class="event-status">RSVP Open</span>
+                <a href="events.html" class="btn btn-secondary btn-sm">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Event Preview 2 -->
+          <article class="event-card" data-category="hackathons">
+            <div class="event-image-box">
+              <img src="assets/images/event-2.jpg" alt="Teams coding at NexusHack hackathon" class="event-image" loading="lazy">
+              <span class="event-badge-tag">Hackathon</span>
+            </div>
+            <div class="event-card-body">
+              <div class="event-meta">
+                <span class="meta-item meta-date">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                  Nov 06–08, 2026
+                </span>
+                <span class="meta-item meta-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  Nexus Hub &bull; On-Site
+                </span>
+              </div>
+              <h3 class="event-title">NexusHack 2026: 48h Sprint</h3>
+              <p class="event-desc">
+                Collaborate in multidisciplinary squads to build high-impact web and mobile solutions with $15,000 in project development grants.
+              </p>
+              <div class="event-card-footer">
+                <span class="event-status">Limited Spots</span>
+                <a href="events.html" class="btn btn-secondary btn-sm">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Event Preview 3 -->
+          <article class="event-card" data-category="workshops">
+            <div class="event-image-box">
+              <img src="assets/images/event-3.jpg" alt="Students in hands-on cloud workshop" class="event-image" loading="lazy">
+              <span class="event-badge-tag">Workshop</span>
+            </div>
+            <div class="event-card-body">
+              <div class="event-meta">
+                <span class="meta-item meta-date">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                  Nov 21, 2026
+                </span>
+                <span class="meta-item meta-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  Interactive Virtual Hall
+                </span>
+              </div>
+              <h3 class="event-title">Modern Cloud &amp; Web Architectures</h3>
+              <p class="event-desc">
+                An intensive 4-hour hands-on lab on micro-frontends, serverless event queues, and zero-trust API security pipelines.
+              </p>
+              <div class="event-card-footer">
+                <span class="event-status">RSVP Open</span>
+                <a href="events.html" class="btn btn-secondary btn-sm">View Details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align: center; margin-top: var(--space-3xl);">
+          <a href="events.html" class="btn btn-primary btn-lg">
+            <span>View All Scheduled Events</span>
+            <span class="btn-icon-right">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         E. GALLERY PREVIEW & INTERACTIVE COMMUNITY SLIDER
+         ---------------------------------------------------------------------- -->
+    <section class="section section-alt" aria-label="Community Gallery Preview">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Life at Nexus</span>
+          <h2 class="section-title">Moments from Our Community</h2>
+          <p class="section-desc">
+            A glimpse into the energy, collaboration, and breakthrough moments shared by our members across past gatherings.
+          </p>
+        </div>
+
+        <!-- Interactive Featured Image Carousel -->
+        <div class="carousel-wrapper" id="communityCarousel" aria-roledescription="carousel" aria-label="Community Highlights Slider" style="margin-bottom: var(--space-2xl);">
+          <div class="carousel-viewport">
+            <div class="carousel-track">
+              <!-- Slide 1 -->
+              <div class="carousel-slide">
+                <img src="assets/images/gallery/gallery-1.jpg" alt="Global AI and Tech Summit auditorium keynote" class="carousel-slide-img">
+                <div class="carousel-slide-overlay">
+                  <span class="carousel-slide-tag">Annual Summit</span>
+                  <h3 class="carousel-slide-title">Keynote Auditorium Sessions</h3>
+                  <p class="carousel-slide-desc">Over 1,200 builders gathering to explore distributed systems, generative AI, and open standards.</p>
+                </div>
+              </div>
+              <!-- Slide 2 -->
+              <div class="carousel-slide">
+                <img src="assets/images/gallery/gallery-2.jpg" alt="Hackathon engineering teams building prototypes" class="carousel-slide-img" loading="lazy">
+                <div class="carousel-slide-overlay">
+                  <span class="carousel-slide-tag">Hackathon</span>
+                  <h3 class="carousel-slide-title">48-Hour Collaborative Sprints</h3>
+                  <p class="carousel-slide-desc">Cross-functional squads turning bold civic and climate tech ideas into working prototypes.</p>
+                </div>
+              </div>
+              <!-- Slide 3 -->
+              <div class="carousel-slide">
+                <img src="assets/images/gallery/gallery-4.jpg" alt="Developers and tech mentors networking at mixer" class="carousel-slide-img" loading="lazy">
+                <div class="carousel-slide-overlay">
+                  <span class="carousel-slide-tag">Networking</span>
+                  <h3 class="carousel-slide-title">Mentorship &amp; Founder Mixers</h3>
+                  <p class="carousel-slide-desc">Connecting university students and early-career engineers directly with staff architects.</p>
+                </div>
+              </div>
+              <!-- Slide 4 -->
+              <div class="carousel-slide">
+                <img src="assets/images/gallery/gallery-8.jpg" alt="Hardware engineer testing edge robotics systems" class="carousel-slide-img" loading="lazy">
+                <div class="carousel-slide-overlay">
+                  <span class="carousel-slide-tag">Hardware Lab</span>
+                  <h3 class="carousel-slide-title">Robotics &amp; Edge AI Demos</h3>
+                  <p class="carousel-slide-desc">Hands-on hardware labs bridging embedded microcontrollers with real-time computer vision.</p>
+                </div>
+              </div>
+              <!-- Slide 5 -->
+              <div class="carousel-slide">
+                <img src="assets/images/gallery/gallery-6.jpg" alt="Award winners celebrating at NexusHack" class="carousel-slide-img" loading="lazy">
+                <div class="carousel-slide-overlay">
+                  <span class="carousel-slide-tag">Awards</span>
+                  <h3 class="carousel-slide-title">Celebrating Open Source Builders</h3>
+                  <p class="carousel-slide-desc">Recognizing top open-source contributors and awarding $15,000 in community project grants.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Previous / Next Controls -->
+          <button type="button" class="carousel-control-btn carousel-prev" aria-label="Previous slide">&#10094;</button>
+          <button type="button" class="carousel-control-btn carousel-next" aria-label="Next slide">&#10095;</button>
+
+          <!-- Carousel Footer Dots & Autoplay Control -->
+          <div class="carousel-footer-bar">
+            <div class="carousel-dots" role="tablist" aria-label="Slide pagination"></div>
+            <div class="carousel-status-group">
+              <span class="carousel-counter">1 / 5</span>
+              <button type="button" class="carousel-autoplay-btn" aria-pressed="true">Pause</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-grid" style="grid-template-columns: repeat(3, 1fr);">
+          <!-- Gallery Item 1 -->
+          <div class="gallery-card">
+            <img src="assets/images/gallery/gallery-1.jpg" alt="Keynote address at Nexus annual auditorium" class="gallery-image" loading="lazy">
+            <div class="gallery-card-overlay">
+              <span class="gallery-item-category">Conference</span>
+              <h3 class="gallery-item-title">Keynote Auditorium Session</h3>
+              <span class="gallery-item-action">Click to inspect &rarr;</span>
+            </div>
+          </div>
+
+          <!-- Gallery Item 2 -->
+          <div class="gallery-card">
+            <img src="assets/images/gallery/gallery-2.jpg" alt="Hackathon team collaborating over code" class="gallery-image" loading="lazy">
+            <div class="gallery-card-overlay">
+              <span class="gallery-item-category">Hackathon</span>
+              <h3 class="gallery-item-title">Collaborative Solution Sprints</h3>
+              <span class="gallery-item-action">Click to inspect &rarr;</span>
+            </div>
+          </div>
+
+          <!-- Gallery Item 3 -->
+          <div class="gallery-card">
+            <img src="assets/images/gallery/gallery-3.jpg" alt="Students engaged in a live workshop" class="gallery-image" loading="lazy">
+            <div class="gallery-card-overlay">
+              <span class="gallery-item-category">Education</span>
+              <h3 class="gallery-item-title">Interactive Code Laboratories</h3>
+              <span class="gallery-item-action">Click to inspect &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: var(--space-2xl);">
+          <a href="gallery.html" class="btn btn-secondary">
+            <span>Explore Full Gallery (9+ Photos)</span>
+            <span class="btn-icon-right">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         F. CALL-TO-ACTION SECTION
+         ---------------------------------------------------------------------- -->
+    <section class="section" aria-label="Join Call to Action">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-inner">
+            <span class="section-eyebrow" style="background: rgba(255, 255, 255, 0.2); color: #ffffff;">Join the Movement</span>
+            <h2 class="cta-title">Ready to Accelerate Your Tech Journey?</h2>
+            <p class="cta-desc">
+              Membership in Nexus Tech Society is completely free. Gain access to private Discord channels, workshop recordings, mentorship sessions, and exclusive hackathons.
+            </p>
+            <div class="cta-buttons">
+              <a href="contact.html" class="btn btn-secondary btn-lg" style="background: #ffffff; color: var(--color-primary); font-weight: 700;">
+                <span>Become a Member Today</span>
+                <span class="btn-icon-right">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </span>
+              </a>
+              <a href="about.html" class="btn btn-outline-white btn-lg">
+                <span>Learn More About Us</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       GALLERY LIGHTBOX COMPONENT
+       ======================================================================== -->
+  <div class="lightbox-modal" id="lightboxModal" aria-hidden="true" role="dialog" aria-label="Image Lightbox Preview">
+    <div class="lightbox-content-box">
+      <button type="button" class="lightbox-close-btn" aria-label="Close Lightbox">&times;</button>
+      <button type="button" class="lightbox-nav-btn lightbox-prev-btn" aria-label="Previous Image">&#10094;</button>
+      
+      <div class="lightbox-image-wrapper">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3C/svg%3E" alt="Enlarged gallery preview" class="lightbox-image">
+      </div>
+
+      <button type="button" class="lightbox-nav-btn lightbox-next-btn" aria-label="Next Image">&#10095;</button>
+
+      <div class="lightbox-caption-bar">
+        <span class="lightbox-title"></span>
+        <span class="lightbox-counter"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       COMMON FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <!-- Col 1: Brand Info -->
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="assets/images/logo.svg" alt="Nexus Tech Society Logo" width="34" height="34">
+            <span class="footer-brand-title">NEXUS <span>TECH</span></span>
+          </div>
+          <p class="footer-brand-desc">
+            Nexus Tech Society is a registered non-profit educational collective dedicated to fostering tech literacy, open-source innovation, and equitable engineering career growth.
+          </p>
+          <div class="footer-social-row">
+            <a href="https://github.com" class="footer-social-link" aria-label="GitHub Profile" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            </a>
+            <a href="https://linkedin.com" class="footer-social-link" aria-label="LinkedIn Organization" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="https://twitter.com" class="footer-social-link" aria-label="Twitter X Account" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>
+            </a>
+            <a href="https://discord.com" class="footer-social-link" aria-label="Discord Server" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="12" r="1"></circle><circle cx="15" cy="12" r="1"></circle><path d="M7.5 7.5c3.5-1 5.5-1 9 0"></path><path d="M7 16.5c3.5 1 6.5 1 10 0"></path><path d="M15.5 17c0 1 1.5 3 2 3 1.5 0 2.833-1.667 3.5-3 .5-1 1-3.5 1-6.5 0-3-1.5-5-2-5.5-.5-.5-2-.5-3.5-.5-1.5 1.5-1.5 2-2 2s-.5-.5-2-2c-1.5 0-3 0-3.5.5-.5.5-2 2.5-2 5.5 0 3 .5 5.5 1 6.5.667 1.333 2 3 3.5 3 .5 0 2-2 2-3"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Navigation Links -->
+        <div>
+          <h4 class="footer-col-title">Explore</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="events.html" class="footer-link">Our Events</a></li>
+            <li><a href="gallery.html" class="footer-link">Photo Gallery</a></li>
+            <li><a href="contact.html" class="footer-link">Contact &amp; Join</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Community Programs -->
+        <div>
+          <h4 class="footer-col-title">Initiatives</h4>
+          <ul class="footer-links-list">
+            <li><a href="events.html" class="footer-link">NexusHack 2026</a></li>
+            <li><a href="about.html" class="footer-link">Mentorship Circles</a></li>
+            <li><a href="about.html" class="footer-link">Open Source Labs</a></li>
+            <li><a href="events.html" class="footer-link">Women in Tech Panel</a></li>
+            <li><a href="contact.html" class="footer-link">Corporate Partners</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Newsletter & Contact -->
+        <div>
+          <h4 class="footer-col-title">Community Digest</h4>
+          <p class="footer-brand-desc">Get invited to upcoming workshops, hackathon alerts, and tech job leads once a month.</p>
+          <form class="footer-newsletter-form" action="#" method="POST">
+            <input type="email" class="footer-newsletter-input" placeholder="Your email address" required aria-label="Subscribe email">
+            <button type="submit" class="footer-newsletter-btn">Join</button>
+          </form>
+          <div class="newsletter-feedback"></div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div>&copy; 2026 Nexus Tech Society. All rights reserved.</div>
+        <div class="footer-legal-links">
+          <a href="about.html">Code of Conduct</a>
+          <a href="contact.html">Privacy Policy</a>
+          <a href="contact.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <!-- Vanilla JavaScript Controller -->
+  <script src="js/script.js"></script>
+</body>
+</html>
+
