@@ -8,6 +8,11 @@ A modern, responsive, multi-page website for **Nexus Tech Society**, an independ
 
 Nexus Tech Society provides an open community platform connecting aspiring developers with seasoned industry leads. The website showcases the organization's mission, scheduled conferences and hackathons, photo memories from community gatherings, and clear avenues to join as a member, speaker, or mentor.
 
+### Live Deployment
+
+- **Live Website:** [https://togin-dennis.github.io/stage2/](https://togin-dennis.github.io/stage2/)
+- **Source Repository:** [https://github.com/Togin-Dennis/stage2](https://github.com/Togin-Dennis/stage2)
+
 ### Key Highlights
 
 - **Dark / Light Mode Toggle:** Persistent theme switcher across all pages powered by CSS custom properties and `localStorage`.
@@ -93,6 +98,7 @@ The website consists of 5 dedicated pages linked through a unified navigation ba
 │   │
 │   └── icons/                   # Vector SVG icons
 │
+├── Project_Report_Togin_Dennis.docx # Stage 2 Applied Learning Project Report
 └── README.md                    # Project documentation
 ```
 
@@ -135,5 +141,3 @@ Double-click `index.html` (or right-click and select **Open with** your preferre
   python -m http.server 5500
   ```
   Then navigate to `http://localhost:5500` in your browser.
-
----
